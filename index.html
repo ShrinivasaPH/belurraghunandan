@@ -942,9 +942,24 @@ var PLAYS=[
 /* Where to buy: add  id:[['Shop name','https://full-link'],...]  — buttons appear on the open book page. */
 var BUY={
  appa:[['Veeraloka Books','https://veeralokabooks.com/book/appa-kaaneyagiddane'],['Harivu Books','https://harivubooks.com/products/appa-kaneyagiddane-stories-dr-beluru-raghunandan-kannada-books']],
- adhinayaki:[['Veeraloka Books','https://veeralokabooks.com/book/adhinayakaki-uodhoo-uodhoo-yellava']]
+ adhinayaki:[['Veeraloka Books','https://veeralokabooks.com/book/adhinayakaki-uodhoo-uodhoo-yellava']],
+ sharmishte:[['Amazon','https://www.amazon.in/Sharmishte-Dr-Beluru-Raghunandan-Paperback/dp/B0FMFN1RT5'],['Veeraloka Books','https://veeralokabooks.com/book/sharmishte']],
+ mohanabk:[['Sapna Online','https://www.sapnaonline.com/books/mohana-tarangini-beluru-raghunandan-939049074x-9789390490745'],['Amazon','https://www.amazon.in/MOHANA-TARANGINI-BELURU-RAGHUNANDAN/dp/939049074X']],
+ roopa:[['Veeraloka Books','https://veeralokabooks.com/book/rupa-rupagalanu-dhati-mathu-belakina-angadi']]
 };
 var BOOKS=[
+ {id:'sharmishte',mt:['sharmishte','sharmishthe','sharmisht'],t:{kn:'ಶರ್ಮಿಷ್ಠೆ',en:'Sharmishte'},lines:['ಶರ್ಮಿಷ್ಠೆ'],art:{m:'mask',c:['#7a2a4f','#2a0d1e','#F3D99A']},
+  brief:{kn:'ದೇವಯಾನಿ–ಶರ್ಮಿಷ್ಠೆಯರ ಕಥೆಯನ್ನು ಹೊಸ ನೋಟದಲ್ಲಿ ಕಟ್ಟಿದ ನಾಟಕ, 2025.',en:'A play that retells the story of Devayani and Sharmishtha, 2025.'},
+  chips:[{kn:'ನಾಟಕ',en:'Play'},{kn:'2025',en:'2025'}],
+  meta:[['genre',{kn:'ನಾಟಕ',en:'Play'}],['year',{kn:'2025',en:'2025'}],['pub',{kn:'ಕಾನ್ಸೆವ್ ಮೀಡಿಯಾ ಅಂಡ್ ಪಬ್ಲಿಷರ್ಸ್',en:'Concve Media and Publishers'}],['lang',{kn:'ಕನ್ನಡ',en:'Kannada'}]]},
+ {id:'mohanabk',mt:['mohana'],t:{kn:'ಮೋಹನ ತರಂಗಿಣಿ',en:'Mohana Tarangini'},lines:['ಮೋಹನ','ತರಂಗಿಣಿ'],art:{m:'mask',c:['#2c2a6b','#120f2e','#F3D99A']},
+  brief:{kn:'ಕನಕದಾಸರ ಮೋಹನ ತರಂಗಿಣಿ ಮಹಾಕಾವ್ಯ ಆಧಾರಿತ ನಾಟಕ.',en:'A play based on Kanakadasa’s epic Mohana Tarangini.'},
+  chips:[{kn:'ನಾಟಕ',en:'Play'}],
+  meta:[['genre',{kn:'ನಾಟಕ',en:'Play'}],['pub',{kn:'ಸಪ್ನ ಬುಕ್ ಹೌಸ್',en:'Sapna Book House'}],['lang',{kn:'ಕನ್ನಡ',en:'Kannada'}]]},
+ {id:'roopa',mt:['rupa','roopa','belakina'],t:{kn:'ರೂಪ ರೂಪಗಳನು ದಾಟಿ ಮತ್ತು ಬೆಳಕಿನ ಅಂಗಡಿ',en:'Rupa Rupagalanu Dhati mattu Belakina Angadi'},lines:['ರೂಪ ರೂಪಗಳನು','ದಾಟಿ ಮತ್ತು','ಬೆಳಕಿನ ಅಂಗಡಿ'],art:{m:'mask',c:['#4a3a6b','#15102a','#F3D99A']},
+  brief:{kn:'ಎರಡು ನಾಟಕಗಳ ಸಂಕಲನ.',en:'A collection of two plays.'},
+  chips:[{kn:'ನಾಟಕಗಳು',en:'Plays'}],
+  meta:[['genre',{kn:'ನಾಟಕಗಳು',en:'Plays'}],['incl',{kn:'ರೂಪ ರೂಪಗಳನು ದಾಟಿ, ಬೆಳಕಿನ ಅಂಗಡಿ',en:'Roopa Roopagalanu Daati, Belakina Angadi'}],['lang',{kn:'ಕನ್ನಡ',en:'Kannada'}]]},
  {id:'shwetapriya',t:{kn:'ಶ್ವೇತಪ್ರಿಯ',en:'Shwetapriya'},lines:['ಶ್ವೇತಪ್ರಿಯ'],art:{m:'lotus',c:['#34507a','#0f1a2e','#F3D99A']},
   brief:{kn:'ಕವನ ಸಂಕಲನ, ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನ, 2011.',en:'Poetry collection, Shwetapriya Prakashana, 2011.'},
   chips:[{kn:'ಕವನ ಸಂಕಲನ',en:'Poetry'},{kn:'2011',en:'2011'}],
