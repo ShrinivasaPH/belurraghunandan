@@ -1643,7 +1643,7 @@ var GALLERY=[
  {id:'stage-chitte',cat:'stage',m:'stage',c:['#6A1B34','#27101c','#F3D99A'],t:{kn:'ಚಿಟ್ಟೆ',en:'Chitte'},s:{kn:'ನಾಟಕ ಪ್ರದರ್ಶನ · 2022',en:'Play screening · 2022'}},
  {id:'speech-1',cat:'speech',m:'mic',c:['#4a3a6b','#15102a','#F3D99A'],t:{kn:'ಭಾಷಣ',en:'Bhashana'},s:{kn:'ಭಾಷಣಗಳು',en:'Speeches'}},
  {id:'speech-2',cat:'speech',m:'mic',c:['#1f6a78','#0a2630','#F3D99A'],t:{kn:'ಉಪನ್ಯಾಸ',en:'Upanyaasa'},s:{kn:'ಭಾಷಣಗಳು',en:'Speeches'}},
- {id:'video-garment',cat:'video',m:'film',fb:'https://www.facebook.com/share/v/19EhMV4VHE/?mibextid=wwXIfr',c:['#6A1B34','#27101c','#F3D99A'],t:{kn:'ಗಾರ್ಮೆಂಟ್ ತಾಯಿ',en:'Garment Thaayi'},s:{kn:'ಕವಿತಾ ವಾಚನ · ಬೆಂಗಳೂರು ಪುಸ್ತಕ ಜಾತ್ರೆ 2026',en:'Poem recitation · Bengaluru Pustaka Jatre 2026'},d:{kn:'ವಾಚನ: ಬೇಲೂರು ರಘುನಂದನ. ಆಯೋಜನೆ: ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ, ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಇಲಾಖೆ ಮತ್ತು ಕನ್ನಡ ಪುಸ್ತಕ ಪ್ರಾಧಿಕಾರ.',en:'Recited by Beluru Raghunandana. Organised by the Greater Bengaluru Authority, the Department of Kannada and Culture, and the Kannada Book Authority.'}},
+ {id:'video-garment',cat:'video',m:'film',img:'videos/Garment Thaayi thumbnail.jpg',pos:'50% 42%',fb:'https://www.facebook.com/share/v/19EhMV4VHE/?mibextid=wwXIfr',c:['#6A1B34','#27101c','#F3D99A'],t:{kn:'ಗಾರ್ಮೆಂಟ್ ತಾಯಿ',en:'Garment Thaayi'},s:{kn:'ಕವಿತಾ ವಾಚನ · ಬೆಂಗಳೂರು ಪುಸ್ತಕ ಜಾತ್ರೆ 2026',en:'Poem recitation · Bengaluru Pustaka Jatre 2026'},d:{kn:'ವಾಚನ: ಬೇಲೂರು ರಘುನಂದನ. ಆಯೋಜನೆ: ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ, ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಇಲಾಖೆ ಮತ್ತು ಕನ್ನಡ ಪುಸ್ತಕ ಪ್ರಾಧಿಕಾರ.',en:'Recited by Beluru Raghunandana. Organised by the Greater Bengaluru Authority, the Department of Kannada and Culture, and the Kannada Book Authority.'}},
  {id:'video-yt',cat:'video',m:'film',c:['#4A1124','#1d1426','#F3D99A'],t:{kn:'ಯೂಟ್ಯೂಬ್ ಚಾನೆಲ್',en:'YouTube channel'},s:{kn:'ವಿಡಿಯೋಗಳು',en:'Videos'},href:'https://www.youtube.com/@raghunandanb.r1996'}
 ];
 function gmotif(m,c){
@@ -1686,7 +1686,7 @@ function gRender(){
 }
 function gShow(){
  var g=glist[gpos],m=$('#glm');if(!g)return;
- if(g.fb){m.innerHTML='<video controls playsinline preload="metadata" src="'+esc(encodeURI(GVID))+'"></video>'}
+ if(g.fb){m.innerHTML='<video controls playsinline preload="metadata" poster="'+esc(encodeURI('videos/Garment Thaayi thumbnail.jpg'))+'" src="'+esc(encodeURI(GVID))+'"></video>'}
  else if(g.yt){m.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+esc(g.yt)+'?rel=0" title="'+esc(T(g.t))+'" allow="accelerometer;encrypted-media;picture-in-picture;fullscreen" allowfullscreen></iframe>'}
  else{var ss=sources(g),k=0,im=new Image();im.alt=T(g.t);im.onerror=function(){if(!im.dataset.tr||im.dataset.tr.split(',').length<3){var q=im.dataset.tr?im.dataset.tr.split(','):[],mm=im.src.match(/\.(jpe?g|png)(?=$|\?)/i);if(mm){q.push(mm[1].toLowerCase());im.dataset.tr=q.join(',');var nx=['jpg','png','jpeg'].filter(function(e){return q.indexOf(e)<0})[0];if(nx){im.src=im.src.replace(/\.(jpe?g|png)(?=$|\?)/i,'.'+nx);return}}}m.innerHTML=gart(g)};m.innerHTML='';m.appendChild(im);im.src=encodeURI(ss[0]);if(ss.length>1){im.style.cursor='pointer';im.onclick=function(){k=(k+1)%ss.length;im.src=encodeURI(ss[k])}}}
  $('#glc').innerHTML='<b>'+esc(T(g.t))+'</b><span>'+esc(T(g.s))+'</span>'+(g.d?'<span>'+esc(T(g.d))+'</span>':'')+(g.fb?'<a class="glfb" href="'+esc(g.fb)+'" target="_blank" rel="noopener noreferrer">'+(lang==='kn'?'ಫೇಸ್‌ಬುಕ್‌ನಲ್ಲಿ ನೋಡಿ':'Watch on Facebook')+'</a>':'');
